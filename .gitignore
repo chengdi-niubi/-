@@ -1,0 +1,29 @@
+# Windows
+[Dd]esktop.ini
+Thumbs.db
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+
+# Node.js
+node_modules/
+
+# APK反编译文件（不打包到小程序）
+apk_decompile/
+*.apk
+*.zip
+extracted_strings.txt
+
+# 微信开发者工具缓存
+miniprogram_npm/
+node_modules/
+cloudfunctions/*/node_modules/
+
+# 日志文件
+*.log
+logs/

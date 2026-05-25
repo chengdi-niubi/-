@@ -1,0 +1,43 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/detail/detail",
+    "pages/favorites/favorites",
+    "pages/addhold/addhold",
+    "pages/manualinput/manualinput",
+    "pages/searchfund/searchfund",
+    "pages/compare/compare",
+    "pages/history/history"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#667eea",
+    "navigationBarTitleText": "数据查询工具",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#667eea",
+    "enablePullDownRefresh": true
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#667eea",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "关注"
+      },
+      {
+        "pagePath": "pages/favorites/favorites",
+        "text": "自选"
+      }
+    ]
+  },
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
+  "sitemapLocation": "sitemap.json",
+  "requiredBackgroundModes": [],
+  "useExtendedLib": {
+    "weui": true
+  }
+}
